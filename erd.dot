@@ -1,0 +1,18 @@
+digraph ERD {
+  graph [rankdir=TB, bgcolor="#f7f9fb", pad=0.34, nodesep=0.48, ranksep=0.66,
+         labelloc=t, label="C-MAPSS  |  SQLite telemetry schema", fontsize=22, fontname="DejaVu Sans"];
+  node [shape=record, style=filled, fillcolor=white, color="#36556d", fontname="DejaVu Sans",
+        fontsize=11, margin="0.18,0.12"];
+  edge [color="#47647b", fontcolor="#354e64", fontname="DejaVu Sans", fontsize=10,
+        arrowsize=0.75];
+  engines [label="{engines|PK engine_id\lUQ subset + split + unit_number\lsubset, split, unit_number\lmax_cycle, true_rul_end\ln_operating_conditions, n_fault_modes\l}"];
+  operating_conditions [label="{operating_conditions|PK subset + op_condition\lrounded_setting_1 to rounded_setting_3\l}"];
+  telemetry [label="{telemetry|PK engine_id + time_in_cycles\lFK engine_id + subset\lFK subset + op_condition\lop_setting_1 to op_setting_3\lraw sensors, selected z-scores, smoothed z-scores\lrul, rul_capped\l}"];
+  sensor_metadata [label="{sensor_metadata|PK sensor_id\lsymbol, description, unit, component\lretained, drop_reason\l}"];
+  sensor_selection [label="{sensor_selection|PK subset + sensor_id\lFK sensor_id\lretained, drop_reason\l}"];
+  { rank=same; engines; operating_conditions; sensor_metadata; }
+  { rank=same; telemetry; sensor_selection; }
+  engines -> telemetry [label="1 to many\nengine ID and subset"];
+  operating_conditions -> telemetry [label="1 to many\nsubset and condition"];
+  sensor_metadata -> sensor_selection [label="1 to many\nsensor ID"];
+}
