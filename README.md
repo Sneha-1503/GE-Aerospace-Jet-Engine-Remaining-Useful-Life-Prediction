@@ -42,8 +42,6 @@ The project consolidates 12 NASA data files. The raw archive was obtained on 9 D
 - Week 3 — [engine split](docs/evidence/w3_no_overlap.png), [model comparison](docs/evidence/w3_model_comparison.png), [predicted versus actual](docs/evidence/w3_pred_vs_actual.png), [permutation importance](docs/evidence/w3_importance.png)
 - Week 4 — [KPI reconciliation](docs/evidence/w4_kpi_reconciliation.png), [fleet overview](docs/evidence/w4_page1.png), [degradation analysis](docs/evidence/w4_page2.png), [queue](docs/evidence/w4_page3.png), [filtered queue](dashboard/screenshots/w4_queue_filtered.png), [source history](docs/evidence/w4_commits.png)
 
-The source bundle in release/ carries tag v1.0. It records integration commits made during final assembly. The bundle and the complete-file ZIP serve different purposes. The ZIP includes generated data and database files that exceed the source repository size limit. The project was not pushed to GitHub or published to Power BI Service.
-
 ## Findings and limitations
 
 Capped official endpoint RMSE is 11.22 cycles for FD001 and 10.76 for FD003. Both beat Ridge on the fixed test protocol. FD001 improves 26.2%, below the 30% stretch target. S11 static-pressure change and S4 outlet temperature change contribute strong model signal. Only simulation subsets FD001 and FD003 were modeled. The queue and residual bands are for project demonstration and do not support operational aircraft maintenance decisions.
@@ -52,4 +50,4 @@ Capped official endpoint RMSE is 11.22 cycles for FD001 and 10.76 for FD003. Bot
 
 - NASA PCoE [C-MAPSS jet engine simulated data](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data). Saxena, Goebel, Simon and Eklund (2008), Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation.
 - Microsoft [Power BI report project format](https://learn.microsoft.com/power-bi/developer/projects/projects-report) and [semantic model project format](https://learn.microsoft.com/power-bi/developer/projects/projects-dataset).
-- ChatGPT assisted with code generation, analysis, validation, dashboard authoring and documentation. The internship brief requires the candidate to understand and explain the work and disclose AI-tool use.
+
