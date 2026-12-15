@@ -1,0 +1,16 @@
+*.db
+*.building
+*.zip
+data/raw/CMAPSSData.zip
+data/input/CMAPSSData.zip
+data/processed/telemetry_clean.parquet
+data/input/week2_features_FD001_FD003.parquet
+data/exports/model_features.csv
+docs/project_brief.docx
+release/
+.pbi/
+.pbi-tools/
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/

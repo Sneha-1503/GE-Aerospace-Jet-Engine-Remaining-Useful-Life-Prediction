@@ -1,0 +1,5 @@
+subset,engine_count,min_cycles,mean_cycles,median_cycles,max_cycles
+FD001,100,128,206.31,199.0,362
+FD002,260,128,206.77,199.0,378
+FD003,100,145,247.2,220.5,525
+FD004,249,128,245.98,234.0,543

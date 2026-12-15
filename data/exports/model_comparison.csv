@@ -1,0 +1,33 @@
+subset,model,evaluation,reference,rmse,mae,r2,nasa_score,over_by_gt20_pct,bias,n
+FD001,Ridge,GroupKFold mean,capped,16.024414,12.642311,0.85186742,14366.702,13.840842,,16592
+FD001,Ridge,held-out engine endpoints,capped,16.660657,13.559006,0.85030485,564.1426,17,3.9796486,100
+FD001,Random Forest,GroupKFold mean,capped,11.070924,7.4635787,0.92905609,6710.782,5.0639527,,16592
+FD001,Random Forest,held-out engine endpoints,capped,12.265337,8.5824152,0.91886981,335.61921,8,2.6425136,100
+FD001,HistGradientBoosting,GroupKFold mean,capped,9.8949747,6.5160446,0.94340148,5267.4658,3.2556523,,16592
+FD001,HistGradientBoosting,held-out engine endpoints,capped,11.418803,7.5691688,0.92968231,286.98982,9,2.2742095,100
+FD001,HistGradientBoosting (raw target),GroupKFold mean,capped,10.677495,6.2377411,0.9341951,7804.6951,5.926399,,16592
+FD001,HistGradientBoosting (raw target),held-out engine endpoints,capped,13.574052,8.3541591,0.90063293,535.39068,9,4.6136145,100
+FD001,Ridge,official test endpoints,capped,15.218598,12.588608,0.85577532,347.22166,12,1.7077065,100
+FD001,Ridge,official test endpoints,raw,16.561951,13.676803,0.8411587,394.29148,12,0.65621915,100
+FD001,Random Forest,official test endpoints,capped,12.198162,8.7365536,0.90734283,226.45673,4,0.070368282,100
+FD001,Random Forest,official test endpoints,raw,13.434001,9.8065536,0.89549161,256.85568,4,-0.99963172,100
+FD001,HistGradientBoosting,official test endpoints,capped,11.224888,8.1447853,0.92153892,186.78898,5,0.51175257,100
+FD001,HistGradientBoosting,official test endpoints,raw,12.425139,9.1957601,0.91059888,214.37975,5,-0.49574758,100
+FD001,HistGradientBoosting (raw target),official test endpoints,capped,12.447877,8.9490122,0.90351032,341.23173,7,3.1661892,100
+FD001,HistGradientBoosting (raw target),official test endpoints,raw,20.690676,14.454115,0.75209241,2089.5438,23,8.0112916,100
+FD003,Ridge,GroupKFold mean,capped,15.071768,11.321568,0.86205492,14938.582,11.351495,,19743
+FD003,Ridge,held-out engine endpoints,capped,14.709109,11.942701,0.8886653,322.60032,14,-0.21756139,100
+FD003,Random Forest,GroupKFold mean,capped,10.750779,6.6653576,0.9291496,7355.8645,3.854265,,19743
+FD003,Random Forest,held-out engine endpoints,capped,9.0137785,6.3367312,0.95819083,114.97612,1,-0.59602003,100
+FD003,HistGradientBoosting,GroupKFold mean,capped,9.7269753,5.9026561,0.94194812,5886.1171,2.8919136,,19743
+FD003,HistGradientBoosting,held-out engine endpoints,capped,8.3005861,5.9104437,0.96454518,95.453763,0,-1.3715868,100
+FD003,HistGradientBoosting (raw target),GroupKFold mean,capped,11.11342,5.9548678,0.92436917,9961.4024,5.8902409,,19743
+FD003,HistGradientBoosting (raw target),held-out engine endpoints,capped,8.8372869,5.335108,0.95981206,118.61486,2,0.83426562,100
+FD003,Ridge,official test endpoints,capped,16.026643,13.222484,0.83255787,459.00582,18,5.4626536,100
+FD003,Ridge,official test endpoints,raw,17.734302,14.659361,0.8164648,535.33005,18,4.0595303,100
+FD003,Random Forest,official test endpoints,capped,12.070113,8.703172,0.90502653,270.58577,5,2.0624258,100
+FD003,Random Forest,official test endpoints,raw,13.926021,10.263172,0.88682637,325.71941,5,0.50242577,100
+FD003,HistGradientBoosting,official test endpoints,capped,10.757717,7.4831609,0.92455684,208.86716,6,1.8777571,100
+FD003,HistGradientBoosting,official test endpoints,raw,12.565465,9.0431609,0.90785999,250.99125,6,0.31775712,100
+FD003,HistGradientBoosting (raw target),official test endpoints,capped,12.493791,8.3753589,0.89824211,351.89028,10,4.1669879,100
+FD003,HistGradientBoosting (raw target),official test endpoints,raw,26.539483,16.791236,0.5889676,27924.821,23,11.839601,100

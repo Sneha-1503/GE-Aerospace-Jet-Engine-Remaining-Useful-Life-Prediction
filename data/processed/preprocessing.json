@@ -1,0 +1,6 @@
+{
+  "smoother": "Mean 10",
+  "window_or_span": 10,
+  "rul_cap": 125,
+  "rows": 265256
+}

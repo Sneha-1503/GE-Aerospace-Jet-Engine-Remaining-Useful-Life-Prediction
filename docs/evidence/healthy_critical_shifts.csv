@@ -1,0 +1,7 @@
+subset,sensor,engine_pairs,median_critical_minus_healthy_z,same_direction
+FD001,sensor_4,100,1.8274127,100
+FD001,sensor_11,100,1.8662629,100
+FD001,sensor_12,100,-1.8464508,100
+FD003,sensor_4,100,1.9162464,100
+FD003,sensor_11,100,1.9799917,100
+FD003,sensor_12,100,-0.3271851,56

@@ -1,0 +1,13 @@
+split,fit_engines,eval_engines,overlap,subset
+development vs held out,80,20,0,FD001
+development CV fold 1,64,16,0,FD001
+development CV fold 2,64,16,0,FD001
+development CV fold 3,64,16,0,FD001
+development CV fold 4,64,16,0,FD001
+development CV fold 5,64,16,0,FD001
+development vs held out,80,20,0,FD003
+development CV fold 1,64,16,0,FD003
+development CV fold 2,64,16,0,FD003
+development CV fold 3,64,16,0,FD003
+development CV fold 4,64,16,0,FD003
+development CV fold 5,64,16,0,FD003

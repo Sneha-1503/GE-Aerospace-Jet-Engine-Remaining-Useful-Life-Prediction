@@ -1,0 +1,25 @@
+subset,feature,mean_rmse_increase,std_rmse_increase,symbol,component,feature_label
+FD001,s11_offset_first10,8.2966118,0.41641937,Ps30,HPC outlet,s11_offset_first10 · Ps30
+FD001,flight_cycle,5.9856137,0.88154688,cycle,Engine operating history,flight_cycle · cycle
+FD001,s4_offset_first10,1.8077897,0.31136305,T50,LPT outlet,s4_offset_first10 · T50
+FD001,s8_offset_first10,1.4092451,0.54857295,Nf,Fan,s8_offset_first10 · Nf
+FD001,s2_smooth10,1.3491329,0.23698886,T24,LPC outlet,s2_smooth10 · T24
+FD001,s9_offset_first10,1.0896957,0.41871356,Nc,Core spool,s9_offset_first10 · Nc
+FD001,s13_offset_first10,0.91841564,0.50174491,NRf,Fan,s13_offset_first10 · NRf
+FD001,s15_offset_first10,0.6823297,0.22987132,BPR,Bypass duct,s15_offset_first10 · BPR
+FD001,s12_offset_first10,0.51731965,0.16750675,phi,Fuel system,s12_offset_first10 · phi
+FD001,s14_offset_first10,0.40867925,0.24901138,NRc,Core spool,s14_offset_first10 · NRc
+FD001,s21_offset_first10,0.38426132,0.10319209,W32,LPT,s21_offset_first10 · W32
+FD001,s3_offset_first10,0.38337582,0.12871827,T30,HPC outlet,s3_offset_first10 · T30
+FD003,s11_offset_first10,5.32745,0.47218912,Ps30,HPC outlet,s11_offset_first10 · Ps30
+FD003,flight_cycle,4.6275737,0.82122555,cycle,Engine operating history,flight_cycle · cycle
+FD003,s4_offset_first10,3.5522846,0.35621842,T50,LPT outlet,s4_offset_first10 · T50
+FD003,s11_ewma10,2.1615036,0.35915011,Ps30,HPC outlet,s11_ewma10 · Ps30
+FD003,s2_offset_first10,1.670383,0.42744678,T24,LPC outlet,s2_offset_first10 · T24
+FD003,s15_offset_first10,1.4580117,0.47712454,BPR,Bypass duct,s15_offset_first10 · BPR
+FD003,s14_offset_first10,1.1995959,0.35377673,NRc,Core spool,s14_offset_first10 · NRc
+FD003,s17_offset_first10,1.0197034,0.18651242,htBleed,Bleed system,s17_offset_first10 · htBleed
+FD003,s12_offset_first10,1.0045234,0.28761972,phi,Fuel system,s12_offset_first10 · phi
+FD003,s8_offset_first10,0.98123465,0.38493606,Nf,Fan,s8_offset_first10 · Nf
+FD003,s9_offset_first10,0.95088174,0.15629941,Nc,Core spool,s9_offset_first10 · Nc
+FD003,s12_offset_15,0.93120103,0.33950544,phi,Fuel system,s12_offset_15 · phi

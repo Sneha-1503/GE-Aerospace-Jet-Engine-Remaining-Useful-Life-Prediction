@@ -1,0 +1,13 @@
+subset,health_state,cycle_rows,engines
+FD001,Critical,3000,100
+FD001,Warning,4600,100
+FD001,Healthy,13031,100
+FD002,Critical,7800,260
+FD002,Warning,11960,260
+FD002,Healthy,33999,260
+FD003,Critical,3000,100
+FD003,Warning,4600,100
+FD003,Healthy,17120,100
+FD004,Critical,7470,249
+FD004,Warning,11454,249
+FD004,Healthy,42325,249

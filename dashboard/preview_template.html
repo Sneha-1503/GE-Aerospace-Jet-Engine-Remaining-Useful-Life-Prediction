@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C-MAPSS Fleet Health</title>
+<style>
+:root{color-scheme:light;--night:#122640;--ink:#1b2c43;--muted:#51667d;--line:#d9e3eb;--cloud:#edf2f7;--teal:#087f83;--orange:#b24526;--blue:#285e8f}
+*{box-sizing:border-box}body{margin:0;background:var(--cloud);color:var(--ink);font:15px/1.45 'Segoe UI',Arial,sans-serif}
+header{background:var(--night);color:white}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;max-width:1480px;margin:auto;padding:16px 30px;font-weight:700}.top small{color:#c9d7e6;font-weight:500}main{max-width:1480px;padding:22px 30px 15px;margin:auto}nav{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:18px}.tab{background:none;border:0;border-radius:3px;padding:9px 13px;color:var(--muted);font:inherit;font-size:14px;font-weight:600;cursor:pointer}.tab[aria-selected=true]{background:#d7e8ef;color:var(--night);font-weight:700}.tab:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #319ca5;outline-offset:2px}
+h1{font-size:36px;letter-spacing:-.03em;margin:0;line-height:1.07}h2{font-size:18px;margin:0;letter-spacing:-.015em}.intro{color:var(--muted);margin:8px 0 15px}.filters{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin:0 0 16px}.filter{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;color:var(--muted)}select{min-height:35px;padding:6px 32px 6px 9px;background:white;color:var(--ink);border:1px solid #a6b6c6;border-radius:4px;font:inherit;font-size:14px;max-width:100%}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:15px}.kpi,.panel{background:#fff;border:1px solid var(--line);border-radius:6px}.kpi{min-height:106px;padding:14px 17px;border-top:3px solid #2f8397}.kpi:nth-child(2){border-top-color:#b24526}.kpi .value{font-variant-numeric:tabular-nums;font-size:35px;line-height:1.1;font-weight:700;margin-top:6px;letter-spacing:-.04em}.kpi .label{font-weight:650}.kpi .mini,.hint{font-size:12px;color:var(--muted);margin:4px 0 0}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:15px}.panel{min-width:0;padding:15px 17px}.grid2 + .panel{margin-top:15px}.panel svg{display:block;width:100%;height:auto;overflow:visible}.legend{display:flex;gap:15px;flex-wrap:wrap;margin:9px 0 0;color:var(--muted);font-size:12px}.legend span::before{content:'';display:inline-block;width:12px;height:8px;margin-right:5px;background:var(--key)}.axis{font:12px 'Segoe UI',Arial,sans-serif;fill:#405872}.tick{stroke:#d7e1eb;stroke-width:1}.queue{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:15px}.queue .detail{display:grid;gap:14px;min-width:0}.scroll{overflow:auto;max-height:440px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:13px}thead th{position:sticky;top:0;background:#f5f8fa;text-align:left;color:#3f5570;font-size:12px;font-weight:700}th,td{padding:7px 8px;border-bottom:1px solid #e3ebf2;text-align:left}table .number{text-align:right}td button{border:none;background:none;padding:0;color:#175c7a;font:inherit;text-decoration:underline;cursor:pointer}tr.active{background:#deeff4}.critical{color:#a43923;font-weight:700}.warning{color:#8a5b12;font-weight:700}.healthy{color:#0a6764;font-weight:700}.empty{padding:22px 0;color:var(--muted)}footer{max-width:1480px;margin:0 auto;padding:9px 30px 20px;color:var(--muted);font-size:11px}.stack{display:grid;gap:12px}.pill{font-size:12px;color:var(--muted);padding-bottom:6px}.cohortlayout{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}@media(max-width:800px){main,.top,footer{padding-left:16px;padding-right:16px}.kpis{grid-template-columns:repeat(2,1fr)}.grid2,.queue,.cohortlayout{grid-template-columns:1fr}.top small{display:none}}
+</style></head><body><header><div class="top">C-MAPSS / Fleet health <small>Interactive browser preview of the Power BI project</small></div></header>
+<main><nav role="tablist" aria-label="Dashboard pages"><button class="tab" role="tab" data-page="overview">Fleet Overview</button><button class="tab" role="tab" data-page="analysis">Degradation Analysis</button><button class="tab" role="tab" data-page="queue">Priority Maintenance Queue</button></nav><section id="view" aria-live="polite"></section></main>
+<footer>NASA PCoE C-MAPSS, Saxena, Goebel, Simon and Eklund (2008) &nbsp; / &nbsp; Model week3-v1 &nbsp; / &nbsp; Simulation prototype</footer>
+<script type="application/json" id="data">__SNAPSHOT__</script>
+<script>
+const data=JSON.parse(document.getElementById('data').textContent);
+const state={page:"overview",subset:"All",health:"All",threshold:30,sensor:"S11 • HPC static pressure",mode:"Below threshold",engine:""};
+const fleet=data.fleet;
+const histories=new Map();
+for(const row of data.history){if(!histories.has(row.engine_id))histories.set(row.engine_id,[]);histories.get(row.engine_id).push(row)}
+const colors={Critical:"#b24526",Warning:"#a37320",Healthy:"#087f83","Near failure":"#b24526",FD001:"#087f83",FD003:"#285e8f",S4:"#285e8f",S11:"#b24526",S12:"#087f83"};
+const names={overview:"Fleet Overview",analysis:"Degradation Analysis",queue:"Priority Maintenance Queue"};
+const format=(n,d=2)=>Number.isFinite(n)?n.toFixed(d):"—";
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mean=a=>a.length?a.reduce((s,v)=>s+v,0)/a.length:NaN;
+function drop(key,label,options){return '<label class="filter">'+esc(label)+'<select data-key="'+key+'" aria-label="'+esc(label)+'">'+options.map(o=>{const [v,l]=Array.isArray(o)?o:[o,o];return '<option value="'+esc(v)+'" '+(String(state[key])===String(v)?'selected':'')+'>'+esc(l)+'</option>'}).join('')+'</select></label>'}
+function common(){return drop("subset","Subset",["All","FD001","FD003"])}
+function limit(){return drop("threshold","Critical threshold",Array.from({length:20},(_,i)=>[5*(i+1),5*(i+1)+" cycles"]))}
+function getRows(useHealth){return fleet.filter(r=>(state.subset==="All"||state.subset===r.subset)&&(!useHealth||state.health==="All"||state.health===r.health_state_pred))}
+function leg(keys){return '<div class="legend">'+keys.map(k=>'<span style="--key:'+(colors[k]||"#285e8f")+'">'+esc(k)+'</span>').join('')+'</div>'}
+function svg(w,h,body,label){return '<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="'+esc(label)+'">'+body+'</svg>'}
+function txt(x,y,t,anchor="middle"){return '<text class="axis" x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+esc(t)+'</text>'}
+function columns(categories,series,label){
+ const w=590,h=175,L=37,R=12,T=14,B=32, area=h-T-B, step=(w-L-R)/categories.length,maxCount=Math.max(1,...series.flatMap(s=>s.values)),top=Math.max(4,Math.ceil(maxCount/4)*4);
+ let html='';for(let i=0;i<=4;i++){let y=T+area*(1-i/4);html+='<line class="tick" x1="'+L+'" x2="'+(w-R)+'" y1="'+y+'" y2="'+y+'"/>'+txt(L-6,y+4,top*i/4,"end")}
+ categories.forEach((c,j)=>{const width=Math.min(45,step*.7/series.length);series.forEach((s,i)=>{const v=s.values[j];const bh=area*v/top;const x=L+(j+.5)*step+(i-series.length/2)*width;
+ html+='<rect x="'+x+'" y="'+(T+area-bh)+'" width="'+(width-2)+'" height="'+bh+'" rx="2" fill="'+(colors[s.name]||"#285e8f")+'"><title>'+esc(c+' · '+s.name+': '+v)+'</title></rect>';
+ if(v)html+=txt(x+(width-2)/2,T+area-bh-4,v)});html+=txt(L+(j+.5)*step,h-8,c)});
+ return svg(w,h,html,label)
+}
+function line(series,label){
+ const all=series.flatMap(s=>s.points);if(!all.length)return '<p class="empty">Select an engine to see the timeline.</p>';
+ const w=590,h=195,L=40,R=12,T=12,B=27, x0=Math.min(...all.map(p=>p[0])),x1=Math.max(x0+1,...all.map(p=>p[0])), y0=Math.floor(Math.min(...all.map(p=>p[1]))), y1=Math.max(y0+1,Math.ceil(Math.max(...all.map(p=>p[1]))));
+ const fx=x=>L+(w-L-R)*(x-x0)/(x1-x0),fy=y=>T+(h-T-B)*(y1-y)/(y1-y0);
+ let html='';for(let i=0;i<=4;i++){const v=y0+(y1-y0)*i/4,Y=fy(v);html+='<line class="tick" x1="'+L+'" x2="'+(w-R)+'" y1="'+Y+'" y2="'+Y+'"/>'+txt(L-5,Y+4,format(v,1),"end")}
+ for(let i=0;i<=5;i++){const x=x0+(x1-x0)*i/5;html+=txt(fx(x),h-8,Math.round(x))}
+ for(const s of series){html+='<polyline fill="none" stroke="'+(colors[s.name]||"#285e8f")+'" stroke-width="2" stroke-linejoin="round" points="'+s.points.map(([x,y])=>fx(x)+','+fy(y)).join(' ')+'"><title>'+esc(s.name)+'</title></polyline>'}
+ return svg(w,h,html,label)
+}
+function panel(h,body,note=""){return '<article class="panel"><h2>'+esc(h)+'</h2>'+(note?'<p class="hint">'+esc(note)+'</p>':'')+body+'</article>'}
+function table(rows,queue){
+ if(!rows.length)return '<p class="empty">No engines meet these filters.</p>';
+ return '<div class="scroll"><table><thead><tr><th>Rank</th><th>Engine ID</th><th class="number">RUL</th><th>Health</th>'+(queue?'<th class="number">Error band</th><th class="number">Δ S4</th><th class="number">Δ S11</th>':'<th>Subset</th>')+'</tr></thead><tbody>'+rows.map(e=>'<tr class="'+(e.engine_id===state.engine?'active':'')+'"><td>'+e.priority+'</td><td><button data-engine="'+esc(e.engine_id)+'" aria-label="Inspect '+esc(e.engine_id)+'">'+esc(e.engine_id)+'</button></td><td class="number">'+format(e.predicted_rul,1)+'</td><td class="'+e.health_state_pred.toLowerCase()+'">'+esc(e.health_state_pred)+'</td>'+(queue?'<td class="number">'+format(e.rul_lower,1)+'–'+format(e.rul_upper,1)+'</td><td class="number">'+format(e.s4_trend)+'</td><td class="number">'+format(e.s11_trend)+'</td>':'<td>'+esc(e.subset)+'</td>')+'</tr>').join('')+'</tbody></table></div>'
+}
+function overview(){
+ const e=getRows(true), flag=e.filter(r=>r.predicted_rul<state.threshold).length, states=['Critical','Warning','Healthy'], subs=state.subset==="All"?["FD001","FD003"]:[state.subset], bins=["0–<30","30–<60","60–<90","90–<120","120–125"];
+ const cards=[["Fleet engines monitored",e.length,"Official test engines"],["Below threshold",flag,"Predicted RUL < "+state.threshold+" cycles"],["Mean predicted RUL",format(mean(e.map(r=>r.predicted_rul))),"Flight cycles"],["Model RMSE",format(Math.sqrt(mean(e.map(r=>r.raw_error_sq)))),"Cycles vs. raw NASA RUL"]];
+ return '<p class="intro">The last observed cycle of each official test engine. Health labels use fixed 30 / 75-cycle cutoffs.</p><div class="filters">'+common()+drop("health","Predicted health",["All",...states])+limit()+'</div><div class="kpis">'+cards.map(([label,v,s])=>'<article class="kpi"><div class="label">'+label+'</div><div class="value" data-metric="'+esc(label)+'">'+v+'</div><div class="mini">'+s+'</div></article>').join('')+'</div><div class="grid2">'+panel("Predicted health by subset",leg(states)+columns(subs,states.map(name=>({name,values:subs.map(sub=>e.filter(r=>r.subset===sub&&r.health_state_pred===name).length)})),"Health by subset"))+panel("Predicted RUL distribution",columns(bins,[{name:"Engines",values:bins.map(b=>e.filter(r=>r.rul_bin===b).length)}],"Engines by predicted RUL range"),"Flight cycles")+'</div>'+panel("Engine lookup",table(e.slice(0,10),false),"Select an engine ID to open its detail in the maintenance queue.");
+}
+function analysis(){
+ const c=data.cohorts.filter(r=>r.sensor===state.sensor&&(state.subset==="All"||state.subset===r.subset));
+ const conds=["Healthy","Near failure"];
+ const series=conds.map(name=>{const map=new Map();for(const r of c.filter(r=>r.cohort===name)){
+   const pair=map.get(r.cycle_bin)||[0,0];pair[0]+=r.mean_z*r.engines;pair[1]+=r.engines;map.set(r.cycle_bin,pair)
+ }return {name,points:[...map].sort(([a],[b])=>a-b).map(([x,[sum,n]])=>[x,sum/n])}});
+ const values=data.importance.filter(i=>state.subset==="All"||i.subset===state.subset).sort((a,b)=>b.mean_rmse_increase-a.mean_rmse_increase).slice(0,12);
+ const max=Math.max(...values.map(v=>v.mean_rmse_increase),1);
+ const w=525,h=325;let body='';values.forEach((v,i)=>{let y=i*25+13;body+=txt(205,y+10,v.feature+" / "+v.subset,"end")+'<rect x="214" y="'+y+'" width="'+(260*v.mean_rmse_increase/max)+'" height="14" rx="2" fill="'+colors[v.subset]+'"><title>'+esc(v.component)+'</title></rect>'+txt(220+260*v.mean_rmse_increase/max,y+11,format(v.mean_rmse_increase,1),"start")});
+ return '<p class="intro">Training-split sensor histories grouped by actual remaining useful life. Model importance comes from held-out training engines.</p><div class="filters">'+common()+drop("sensor","Sensor",Object.keys(data.sensors))+'</div><div class="grid2 cohortlayout">'+panel("Smoothed sensor behavior",leg(conds)+line(series,"Sensor comparison over flight cycles"),"Mean z-score by 25-flight-cycle bin. Healthy >75 cycles, near failure <30; bins with fewer than five engines per subset and cohort are omitted.")+panel("Permutation importance",leg(["FD001","FD003"])+svg(w,h,body,"Top permutation importance"),"Increase in prediction RMSE when a feature is shuffled. Units are flight cycles.")+'</div>';
+}
+function queue(){
+ const all=getRows(false), e=all.filter(r=>state.mode==="Full fleet"||r.predicted_rul<state.threshold);
+ const chosen=all.find(r=>r.engine_id===state.engine);
+ const trace=chosen?histories.get(chosen.engine_id)||[]:[];
+ const detail=chosen?'<div class="pill">'+esc(chosen.engine_id)+' · '+format(chosen.predicted_rul,1)+' cycles predicted · band '+format(chosen.rul_lower,1)+'–'+format(chosen.rul_upper,1)+'</div>':'';
+ return '<p class="intro">Lowest predicted RUL first. '+all.filter(r=>r.predicted_rul<state.threshold).length+' engines below '+state.threshold+' cycles in this fleet selection.</p><div class="filters">'+common()+limit()+drop("mode","Queue view",["Below threshold","Full fleet"])+drop("engine","Engine detail",[["","Select an engine"],...all.map(r=>r.engine_id)])+'</div><div class="queue">'+panel("Ranked maintenance queue",table(e,true),"RUL and error band in cycles. Δ shows the change in smoothed z-score over the last 10 observed readings.")+'<div class="detail">'+panel("Selected engine · predicted RUL",detail+line([{name:"Predicted RUL",points:trace.map(r=>[r.time_in_cycles,r.predicted_rul])}],"Predicted remaining useful life"),"Observed flight cycle on horizontal axis.")+panel("Selected engine · sensor traces",leg(["S4","S11","S12"])+line([4,11,12].map(n=>({name:"S"+n,points:trace.map(r=>[r.time_in_cycles,r["sensor_"+n+"_z_smooth"]])})),"Smoothed sensor traces"),"Normalized smoothed readings by observed flight cycle.")+'</div></div>';
+}
+function render(){
+ document.querySelectorAll('[data-page]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.page===state.page)));
+ const body={overview,analysis,queue}[state.page]();
+ document.getElementById('view').innerHTML='<h1>'+names[state.page]+'</h1>'+body;
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.page){state.page=b.dataset.page;render()}
+ if(b.dataset.engine){state.engine=b.dataset.engine;state.page="queue";render()}
+});
+document.addEventListener('change',e=>{const k=e.target.dataset.key;if(!k)return;
+ state[k]=k==="threshold"?Number(e.target.value):e.target.value;
+ if(k==="subset"&&state.subset!=="All"&&state.engine&&!state.engine.startsWith(state.subset))state.engine="";
+ render();
+});
+render();
+</script></body></html>

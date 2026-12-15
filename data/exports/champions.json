@@ -1,0 +1,26 @@
+{
+  "FD001": {
+    "model": "HistGradientBoosting",
+    "params": {
+      "histgradientboostingregressor__min_samples_leaf": 65,
+      "histgradientboostingregressor__max_leaf_nodes": 17,
+      "histgradientboostingregressor__max_iter": 150,
+      "histgradientboostingregressor__max_features": 0.85,
+      "histgradientboostingregressor__learning_rate": 0.075,
+      "histgradientboostingregressor__l2_regularization": 4.0
+    },
+    "error_band": 22.84210940679708
+  },
+  "FD003": {
+    "model": "HistGradientBoosting",
+    "params": {
+      "histgradientboostingregressor__min_samples_leaf": 40,
+      "histgradientboostingregressor__max_leaf_nodes": 35,
+      "histgradientboostingregressor__max_iter": 100,
+      "histgradientboostingregressor__max_features": 0.4,
+      "histgradientboostingregressor__learning_rate": 0.055,
+      "histgradientboostingregressor__l2_regularization": 0.25
+    },
+    "error_band": 14.410083015868988
+  }
+}

@@ -1,0 +1,9 @@
+subset,split,engines,cycle_rows,operating_conditions,fault_modes
+FD001,train,100,20631,1,1
+FD001,test,100,13096,1,1
+FD002,train,260,53759,6,1
+FD002,test,259,33991,6,1
+FD003,train,100,24720,1,2
+FD003,test,100,16596,1,2
+FD004,train,249,61249,6,2
+FD004,test,248,41214,6,2

@@ -1,0 +1,22 @@
+sensor_id,symbol,description,unit,component
+1,T2,Total temperature at fan inlet,°R,Fan inlet
+2,T24,Total temperature at LPC outlet,°R,LPC outlet
+3,T30,Total temperature at HPC outlet,°R,HPC outlet
+4,T50,Total temperature at LPT outlet,°R,LPT outlet
+5,P2,Pressure at fan inlet,psia,Fan inlet
+6,P15,Total pressure in bypass duct,psia,Bypass duct
+7,P30,Total pressure at HPC outlet,psia,HPC outlet
+8,Nf,Physical fan speed,rpm,Fan
+9,Nc,Physical core speed,rpm,Core spool
+10,epr,Engine pressure ratio (P50/P2),–,Engine pressure ratio
+11,Ps30,Static pressure at HPC outlet,psia,HPC outlet
+12,phi,Ratio of fuel flow to Ps30,pps/psi,Fuel system
+13,NRf,Corrected fan speed,rpm,Fan
+14,NRc,Corrected core speed,rpm,Core spool
+15,BPR,Bypass ratio,–,Bypass duct
+16,farB,Burner fuel-air ratio,–,Combustor
+17,htBleed,Bleed enthalpy,–,Bleed system
+18,Nf_dmd,Demanded fan speed,rpm,Fan
+19,PCNfR_dmd,Demanded corrected fan speed,rpm,Fan
+20,W31,HPT coolant bleed,lbm/s,HPT
+21,W32,LPT coolant bleed,lbm/s,LPT

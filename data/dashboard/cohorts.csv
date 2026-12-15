@@ -1,0 +1,124 @@
+subset,cohort,cycle_bin,sensor,mean_z,engines
+FD001,Healthy,1,S11 • HPC static pressure,-0.70727557,100
+FD001,Healthy,1,S12 • Fuel flow / pressure,0.67405301,100
+FD001,Healthy,1,S4 • LPT outlet temperature,-0.68959135,100
+FD001,Healthy,26,S11 • HPC static pressure,-0.65623909,100
+FD001,Healthy,26,S12 • Fuel flow / pressure,0.63254118,100
+FD001,Healthy,26,S4 • LPT outlet temperature,-0.64637011,100
+FD001,Healthy,51,S11 • HPC static pressure,-0.55879217,100
+FD001,Healthy,51,S12 • Fuel flow / pressure,0.5365212,100
+FD001,Healthy,51,S4 • LPT outlet temperature,-0.55673987,100
+FD001,Healthy,76,S11 • HPC static pressure,-0.46824861,93
+FD001,Healthy,76,S12 • Fuel flow / pressure,0.47383532,93
+FD001,Healthy,76,S4 • LPT outlet temperature,-0.44758216,93
+FD001,Healthy,101,S11 • HPC static pressure,-0.35731688,75
+FD001,Healthy,101,S12 • Fuel flow / pressure,0.36753836,75
+FD001,Healthy,101,S4 • LPT outlet temperature,-0.3461957,75
+FD001,Healthy,126,S11 • HPC static pressure,-0.3085829,45
+FD001,Healthy,126,S12 • Fuel flow / pressure,0.28145933,45
+FD001,Healthy,126,S4 • LPT outlet temperature,-0.27837104,45
+FD001,Healthy,151,S11 • HPC static pressure,-0.24036971,26
+FD001,Healthy,151,S12 • Fuel flow / pressure,0.25736973,26
+FD001,Healthy,151,S4 • LPT outlet temperature,-0.27444899,26
+FD001,Healthy,176,S11 • HPC static pressure,-0.09903837,17
+FD001,Healthy,176,S12 • Fuel flow / pressure,0.11917869,17
+FD001,Healthy,176,S4 • LPT outlet temperature,-0.11004777,17
+FD001,Healthy,201,S11 • HPC static pressure,-0.018976495,9
+FD001,Healthy,201,S12 • Fuel flow / pressure,0.029746192,9
+FD001,Healthy,201,S4 • LPT outlet temperature,-0.035753861,9
+FD001,Near failure,101,S11 • HPC static pressure,0.8436324,10
+FD001,Near failure,101,S12 • Fuel flow / pressure,-0.88177979,10
+FD001,Near failure,101,S4 • LPT outlet temperature,0.76935732,10
+FD001,Near failure,126,S11 • HPC static pressure,1.206961,27
+FD001,Near failure,126,S12 • Fuel flow / pressure,-1.1796286,27
+FD001,Near failure,126,S4 • LPT outlet temperature,1.1437734,27
+FD001,Near failure,151,S11 • HPC static pressure,1.2651234,51
+FD001,Near failure,151,S12 • Fuel flow / pressure,-1.2378136,51
+FD001,Near failure,151,S4 • LPT outlet temperature,1.208034,51
+FD001,Near failure,176,S11 • HPC static pressure,1.4628683,50
+FD001,Near failure,176,S12 • Fuel flow / pressure,-1.3711479,50
+FD001,Near failure,176,S4 • LPT outlet temperature,1.4223915,50
+FD001,Near failure,201,S11 • HPC static pressure,1.6196445,29
+FD001,Near failure,201,S12 • Fuel flow / pressure,-1.5845476,29
+FD001,Near failure,201,S4 • LPT outlet temperature,1.6315029,29
+FD001,Near failure,226,S11 • HPC static pressure,1.5792246,18
+FD001,Near failure,226,S12 • Fuel flow / pressure,-1.4746643,18
+FD001,Near failure,226,S4 • LPT outlet temperature,1.5251564,18
+FD001,Near failure,251,S11 • HPC static pressure,1.6656678,13
+FD001,Near failure,251,S12 • Fuel flow / pressure,-1.6004859,13
+FD001,Near failure,251,S4 • LPT outlet temperature,1.6499133,13
+FD001,Near failure,276,S11 • HPC static pressure,1.9403126,7
+FD001,Near failure,276,S12 • Fuel flow / pressure,-1.9095055,7
+FD001,Near failure,276,S4 • LPT outlet temperature,1.8970745,7
+FD003,Healthy,1,S11 • HPC static pressure,-0.52991807,100
+FD003,Healthy,1,S12 • Fuel flow / pressure,-0.35261917,100
+FD003,Healthy,1,S4 • LPT outlet temperature,-0.51639754,100
+FD003,Healthy,26,S11 • HPC static pressure,-0.50657403,100
+FD003,Healthy,26,S12 • Fuel flow / pressure,-0.3563987,100
+FD003,Healthy,26,S4 • LPT outlet temperature,-0.47277218,100
+FD003,Healthy,51,S11 • HPC static pressure,-0.4484697,100
+FD003,Healthy,51,S12 • Fuel flow / pressure,-0.35704234,100
+FD003,Healthy,51,S4 • LPT outlet temperature,-0.40968865,100
+FD003,Healthy,76,S11 • HPC static pressure,-0.38342786,98
+FD003,Healthy,76,S12 • Fuel flow / pressure,-0.33978158,98
+FD003,Healthy,76,S4 • LPT outlet temperature,-0.37407696,98
+FD003,Healthy,101,S11 • HPC static pressure,-0.39909649,83
+FD003,Healthy,101,S12 • Fuel flow / pressure,-0.28738385,83
+FD003,Healthy,101,S4 • LPT outlet temperature,-0.36158144,83
+FD003,Healthy,126,S11 • HPC static pressure,-0.44436696,60
+FD003,Healthy,126,S12 • Fuel flow / pressure,-0.18236624,60
+FD003,Healthy,126,S4 • LPT outlet temperature,-0.43486896,60
+FD003,Healthy,151,S11 • HPC static pressure,-0.45112881,45
+FD003,Healthy,151,S12 • Fuel flow / pressure,-0.091369532,45
+FD003,Healthy,151,S4 • LPT outlet temperature,-0.42635083,45
+FD003,Healthy,176,S11 • HPC static pressure,-0.39223206,37
+FD003,Healthy,176,S12 • Fuel flow / pressure,-0.0075619132,37
+FD003,Healthy,176,S4 • LPT outlet temperature,-0.40755743,37
+FD003,Healthy,201,S11 • HPC static pressure,-0.52349442,26
+FD003,Healthy,201,S12 • Fuel flow / pressure,0.080678239,26
+FD003,Healthy,201,S4 • LPT outlet temperature,-0.50157237,26
+FD003,Healthy,226,S11 • HPC static pressure,-0.5039013,21
+FD003,Healthy,226,S12 • Fuel flow / pressure,0.10062625,21
+FD003,Healthy,226,S4 • LPT outlet temperature,-0.50263977,21
+FD003,Healthy,251,S11 • HPC static pressure,-0.52771986,14
+FD003,Healthy,251,S12 • Fuel flow / pressure,0.13557549,14
+FD003,Healthy,251,S4 • LPT outlet temperature,-0.51356602,14
+FD003,Healthy,276,S11 • HPC static pressure,-0.62476057,10
+FD003,Healthy,276,S12 • Fuel flow / pressure,0.10420448,10
+FD003,Healthy,276,S4 • LPT outlet temperature,-0.59937912,10
+FD003,Healthy,301,S11 • HPC static pressure,-0.42302638,10
+FD003,Healthy,301,S12 • Fuel flow / pressure,0.31124586,10
+FD003,Healthy,301,S4 • LPT outlet temperature,-0.49127159,10
+FD003,Healthy,326,S11 • HPC static pressure,-0.35998327,9
+FD003,Healthy,326,S12 • Fuel flow / pressure,0.38449183,9
+FD003,Healthy,326,S4 • LPT outlet temperature,-0.39125374,9
+FD003,Healthy,351,S11 • HPC static pressure,-0.3254829,6
+FD003,Healthy,351,S12 • Fuel flow / pressure,0.33566725,6
+FD003,Healthy,351,S4 • LPT outlet temperature,-0.34343672,6
+FD003,Healthy,376,S11 • HPC static pressure,-0.19635114,5
+FD003,Healthy,376,S12 • Fuel flow / pressure,0.52517605,5
+FD003,Healthy,376,S4 • LPT outlet temperature,-0.17171356,5
+FD003,Near failure,126,S11 • HPC static pressure,1.3770138,18
+FD003,Near failure,126,S12 • Fuel flow / pressure,-0.75283754,18
+FD003,Near failure,126,S4 • LPT outlet temperature,1.41284,18
+FD003,Near failure,151,S11 • HPC static pressure,1.4546614,40
+FD003,Near failure,151,S12 • Fuel flow / pressure,-0.5121814,40
+FD003,Near failure,151,S4 • LPT outlet temperature,1.4780433,40
+FD003,Near failure,176,S11 • HPC static pressure,1.5209835,39
+FD003,Near failure,176,S12 • Fuel flow / pressure,0.10930513,39
+FD003,Near failure,176,S4 • LPT outlet temperature,1.5262574,39
+FD003,Near failure,201,S11 • HPC static pressure,1.6352121,26
+FD003,Near failure,201,S12 • Fuel flow / pressure,0.98904157,26
+FD003,Near failure,201,S4 • LPT outlet temperature,1.5782878,26
+FD003,Near failure,226,S11 • HPC static pressure,1.7320528,21
+FD003,Near failure,226,S12 • Fuel flow / pressure,1.1041056,21
+FD003,Near failure,226,S4 • LPT outlet temperature,1.5917552,21
+FD003,Near failure,251,S11 • HPC static pressure,1.8459129,16
+FD003,Near failure,251,S12 • Fuel flow / pressure,1.5556327,16
+FD003,Near failure,251,S4 • LPT outlet temperature,1.6956347,16
+FD003,Near failure,276,S11 • HPC static pressure,1.4907666,12
+FD003,Near failure,276,S12 • Fuel flow / pressure,2.0937457,12
+FD003,Near failure,276,S4 • LPT outlet temperature,1.3085297,12
+FD003,Near failure,301,S11 • HPC static pressure,1.679304,11
+FD003,Near failure,301,S12 • Fuel flow / pressure,2.2448359,11
+FD003,Near failure,301,S4 • LPT outlet temperature,1.4483784,11

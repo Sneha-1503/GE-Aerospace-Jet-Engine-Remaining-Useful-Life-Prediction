@@ -1,0 +1,801 @@
+subset,model,engine_id,time_in_cycles,actual_rul_capped,pred_rul_capped
+FD001,Ridge,FD001_train_1,48,125,122.54601
+FD001,Ridge,FD001_train_1,82,110,117.02682
+FD001,Ridge,FD001_train_1,116,76,97.90203
+FD001,Ridge,FD001_train_1,149,43,70.103686
+FD001,Ridge,FD001_train_1,183,9,17.945471
+FD001,Ridge,FD001_train_12,43,125,102.89568
+FD001,Ridge,FD001_train_12,73,97,103.99271
+FD001,Ridge,FD001_train_12,102,68,94.812324
+FD001,Ridge,FD001_train_12,132,38,54.178289
+FD001,Ridge,FD001_train_12,162,8,13.34024
+FD001,Ridge,FD001_train_18,49,125,117.98594
+FD001,Ridge,FD001_train_18,83,112,114.85765
+FD001,Ridge,FD001_train_18,117,78,94.463491
+FD001,Ridge,FD001_train_18,152,43,67.866209
+FD001,Ridge,FD001_train_18,186,9,0
+FD001,Ridge,FD001_train_2,72,125,115.68555
+FD001,Ridge,FD001_train_2,122,125,119.96722
+FD001,Ridge,FD001_train_2,173,114,94.090306
+FD001,Ridge,FD001_train_2,223,64,58.615482
+FD001,Ridge,FD001_train_2,273,14,0
+FD001,Ridge,FD001_train_25,58,125,116.59078
+FD001,Ridge,FD001_train_25,98,125,100.36354
+FD001,Ridge,FD001_train_25,138,92,102.83517
+FD001,Ridge,FD001_train_25,179,51,67.856717
+FD001,Ridge,FD001_train_25,219,11,5.0260631
+FD001,Ridge,FD001_train_29,41,122,115.01973
+FD001,Ridge,FD001_train_29,70,93,102.7096
+FD001,Ridge,FD001_train_29,98,65,82.815464
+FD001,Ridge,FD001_train_29,127,36,61.081779
+FD001,Ridge,FD001_train_29,155,8,8.4569862
+FD001,Ridge,FD001_train_36,40,118,101.48416
+FD001,Ridge,FD001_train_36,68,90,101.18882
+FD001,Ridge,FD001_train_36,95,63,84.877186
+FD001,Ridge,FD001_train_36,123,35,58.071389
+FD001,Ridge,FD001_train_36,151,7,18.849297
+FD001,Ridge,FD001_train_37,43,125,115.34155
+FD001,Ridge,FD001_train_37,73,97,92.86969
+FD001,Ridge,FD001_train_37,102,68,83.773682
+FD001,Ridge,FD001_train_37,132,38,54.364624
+FD001,Ridge,FD001_train_37,162,8,11.455473
+FD001,Ridge,FD001_train_39,32,96,115.09004
+FD001,Ridge,FD001_train_39,55,73,104.19631
+FD001,Ridge,FD001_train_39,77,51,85.746952
+FD001,Ridge,FD001_train_39,100,28,70.89621
+FD001,Ridge,FD001_train_39,122,6,8.7231334
+FD001,Ridge,FD001_train_44,48,125,122.67267
+FD001,Ridge,FD001_train_44,82,110,112.36288
+FD001,Ridge,FD001_train_44,116,76,93.986368
+FD001,Ridge,FD001_train_44,149,43,62.856318
+FD001,Ridge,FD001_train_44,183,9,0
+FD001,Ridge,FD001_train_49,54,125,114.83539
+FD001,Ridge,FD001_train_49,92,123,108.18937
+FD001,Ridge,FD001_train_49,129,86,101.48892
+FD001,Ridge,FD001_train_49,167,48,58.911275
+FD001,Ridge,FD001_train_49,205,10,11.686781
+FD001,Ridge,FD001_train_5,68,125,125
+FD001,Ridge,FD001_train_5,115,125,112.47148
+FD001,Ridge,FD001_train_5,162,107,90.477903
+FD001,Ridge,FD001_train_5,209,60,59.037114
+FD001,Ridge,FD001_train_5,256,13,0
+FD001,Ridge,FD001_train_57,35,102,125
+FD001,Ridge,FD001_train_57,59,78,112.22998
+FD001,Ridge,FD001_train_57,83,54,100.07383
+FD001,Ridge,FD001_train_57,107,30,63.808296
+FD001,Ridge,FD001_train_57,131,6,9.2330378
+FD001,Ridge,FD001_train_72,54,125,117.04482
+FD001,Ridge,FD001_train_72,91,122,111.85044
+FD001,Ridge,FD001_train_72,128,85,97.960613
+FD001,Ridge,FD001_train_72,166,47,62.552793
+FD001,Ridge,FD001_train_72,203,10,6.8221664
+FD001,Ridge,FD001_train_75,58,125,111.27453
+FD001,Ridge,FD001_train_75,98,125,106.97657
+FD001,Ridge,FD001_train_75,138,91,88.88955
+FD001,Ridge,FD001_train_75,178,51,58.197648
+FD001,Ridge,FD001_train_75,218,11,22.3871
+FD001,Ridge,FD001_train_78,58,125,121.92187
+FD001,Ridge,FD001_train_78,99,125,98.598356
+FD001,Ridge,FD001_train_78,139,92,92.963464
+FD001,Ridge,FD001_train_78,180,51,46.849064
+FD001,Ridge,FD001_train_78,220,11,0
+FD001,Ridge,FD001_train_79,50,125,119.08212
+FD001,Ridge,FD001_train_79,85,114,116.47867
+FD001,Ridge,FD001_train_79,120,79,92.248182
+FD001,Ridge,FD001_train_79,155,44,64.290197
+FD001,Ridge,FD001_train_79,190,9,0
+FD001,Ridge,FD001_train_81,60,125,116.11345
+FD001,Ridge,FD001_train_81,102,125,109.83785
+FD001,Ridge,FD001_train_81,144,96,87.371955
+FD001,Ridge,FD001_train_81,186,54,61.08197
+FD001,Ridge,FD001_train_81,228,12,22.165537
+FD001,Ridge,FD001_train_84,67,125,104.24284
+FD001,Ridge,FD001_train_84,114,125,95.720246
+FD001,Ridge,FD001_train_84,161,106,81.561412
+FD001,Ridge,FD001_train_84,207,60,57.569664
+FD001,Ridge,FD001_train_84,254,13,25.467401
+FD001,Ridge,FD001_train_90,39,115,119.43039
+FD001,Ridge,FD001_train_90,66,88,102.77353
+FD001,Ridge,FD001_train_90,93,61,89.332455
+FD001,Ridge,FD001_train_90,120,34,61.487359
+FD001,Ridge,FD001_train_90,147,7,2.1395698
+FD001,Random Forest,FD001_train_1,48,125,123.96341
+FD001,Random Forest,FD001_train_1,82,110,119.12665
+FD001,Random Forest,FD001_train_1,116,76,85.711362
+FD001,Random Forest,FD001_train_1,149,43,48.610354
+FD001,Random Forest,FD001_train_1,183,9,12.770929
+FD001,Random Forest,FD001_train_12,43,125,116.27164
+FD001,Random Forest,FD001_train_12,73,97,105.17082
+FD001,Random Forest,FD001_train_12,102,68,91.364557
+FD001,Random Forest,FD001_train_12,132,38,33.745314
+FD001,Random Forest,FD001_train_12,162,8,7.3217453
+FD001,Random Forest,FD001_train_18,49,125,122.06303
+FD001,Random Forest,FD001_train_18,83,112,119.46102
+FD001,Random Forest,FD001_train_18,117,78,85.180157
+FD001,Random Forest,FD001_train_18,152,43,53.902975
+FD001,Random Forest,FD001_train_18,186,9,10.115196
+FD001,Random Forest,FD001_train_2,72,125,119.54207
+FD001,Random Forest,FD001_train_2,122,125,121.27113
+FD001,Random Forest,FD001_train_2,173,114,105.12653
+FD001,Random Forest,FD001_train_2,223,64,59.690915
+FD001,Random Forest,FD001_train_2,273,14,12.648277
+FD001,Random Forest,FD001_train_25,58,125,121.07597
+FD001,Random Forest,FD001_train_25,98,125,112.45392
+FD001,Random Forest,FD001_train_25,138,92,103.38816
+FD001,Random Forest,FD001_train_25,179,51,53.215004
+FD001,Random Forest,FD001_train_25,219,11,9.9994691
+FD001,Random Forest,FD001_train_29,41,122,124.2869
+FD001,Random Forest,FD001_train_29,70,93,107.28623
+FD001,Random Forest,FD001_train_29,98,65,69.323192
+FD001,Random Forest,FD001_train_29,127,36,42.845328
+FD001,Random Forest,FD001_train_29,155,8,8.8894572
+FD001,Random Forest,FD001_train_36,40,118,123.89477
+FD001,Random Forest,FD001_train_36,68,90,114.11082
+FD001,Random Forest,FD001_train_36,95,63,75.925747
+FD001,Random Forest,FD001_train_36,123,35,41.335226
+FD001,Random Forest,FD001_train_36,151,7,12.166615
+FD001,Random Forest,FD001_train_37,43,125,123.47373
+FD001,Random Forest,FD001_train_37,73,97,101.63131
+FD001,Random Forest,FD001_train_37,102,68,65.948444
+FD001,Random Forest,FD001_train_37,132,38,40.329914
+FD001,Random Forest,FD001_train_37,162,8,10.353454
+FD001,Random Forest,FD001_train_39,32,96,122.78581
+FD001,Random Forest,FD001_train_39,55,73,114.20978
+FD001,Random Forest,FD001_train_39,77,51,78.347619
+FD001,Random Forest,FD001_train_39,100,28,45.071097
+FD001,Random Forest,FD001_train_39,122,6,8.2014227
+FD001,Random Forest,FD001_train_44,48,125,121.12102
+FD001,Random Forest,FD001_train_44,82,110,119.61078
+FD001,Random Forest,FD001_train_44,116,76,89.168536
+FD001,Random Forest,FD001_train_44,149,43,48.305575
+FD001,Random Forest,FD001_train_44,183,9,8.9135879
+FD001,Random Forest,FD001_train_49,54,125,121.89269
+FD001,Random Forest,FD001_train_49,92,123,108.80094
+FD001,Random Forest,FD001_train_49,129,86,104.61809
+FD001,Random Forest,FD001_train_49,167,48,41.908858
+FD001,Random Forest,FD001_train_49,205,10,11.749535
+FD001,Random Forest,FD001_train_5,68,125,122.52706
+FD001,Random Forest,FD001_train_5,115,125,115.48208
+FD001,Random Forest,FD001_train_5,162,107,98.423506
+FD001,Random Forest,FD001_train_5,209,60,61.014128
+FD001,Random Forest,FD001_train_5,256,13,10.6367
+FD001,Random Forest,FD001_train_57,35,102,124.67803
+FD001,Random Forest,FD001_train_57,59,78,123.02994
+FD001,Random Forest,FD001_train_57,83,54,87.884744
+FD001,Random Forest,FD001_train_57,107,30,40.193988
+FD001,Random Forest,FD001_train_57,131,6,9.1283866
+FD001,Random Forest,FD001_train_72,54,125,122.62523
+FD001,Random Forest,FD001_train_72,91,122,116.21218
+FD001,Random Forest,FD001_train_72,128,85,89.156408
+FD001,Random Forest,FD001_train_72,166,47,45.180122
+FD001,Random Forest,FD001_train_72,203,10,5.3040756
+FD001,Random Forest,FD001_train_75,58,125,116.43591
+FD001,Random Forest,FD001_train_75,98,125,99.541706
+FD001,Random Forest,FD001_train_75,138,91,72.367819
+FD001,Random Forest,FD001_train_75,178,51,42.311614
+FD001,Random Forest,FD001_train_75,218,11,11.988496
+FD001,Random Forest,FD001_train_78,58,125,121.88254
+FD001,Random Forest,FD001_train_78,99,125,101.63889
+FD001,Random Forest,FD001_train_78,139,92,88.27585
+FD001,Random Forest,FD001_train_78,180,51,50.797148
+FD001,Random Forest,FD001_train_78,220,11,11.036606
+FD001,Random Forest,FD001_train_79,50,125,123.07265
+FD001,Random Forest,FD001_train_79,85,114,118.24723
+FD001,Random Forest,FD001_train_79,120,79,92.845502
+FD001,Random Forest,FD001_train_79,155,44,50.882192
+FD001,Random Forest,FD001_train_79,190,9,8.5330549
+FD001,Random Forest,FD001_train_81,60,125,120.65939
+FD001,Random Forest,FD001_train_81,102,125,117.03352
+FD001,Random Forest,FD001_train_81,144,96,95.804643
+FD001,Random Forest,FD001_train_81,186,54,46.844813
+FD001,Random Forest,FD001_train_81,228,12,14.752808
+FD001,Random Forest,FD001_train_84,67,125,116.30145
+FD001,Random Forest,FD001_train_84,114,125,113.26607
+FD001,Random Forest,FD001_train_84,161,106,80.453365
+FD001,Random Forest,FD001_train_84,207,60,50.66662
+FD001,Random Forest,FD001_train_84,254,13,12.494193
+FD001,Random Forest,FD001_train_90,39,115,124.44439
+FD001,Random Forest,FD001_train_90,66,88,104.20682
+FD001,Random Forest,FD001_train_90,93,61,78.235731
+FD001,Random Forest,FD001_train_90,120,34,43.589858
+FD001,Random Forest,FD001_train_90,147,7,11.466793
+FD001,HistGradientBoosting,FD001_train_1,48,125,125
+FD001,HistGradientBoosting,FD001_train_1,82,110,122.44406
+FD001,HistGradientBoosting,FD001_train_1,116,76,76.728637
+FD001,HistGradientBoosting,FD001_train_1,149,43,51.605164
+FD001,HistGradientBoosting,FD001_train_1,183,9,10.591577
+FD001,HistGradientBoosting,FD001_train_12,43,125,117.91247
+FD001,HistGradientBoosting,FD001_train_12,73,97,105.91616
+FD001,HistGradientBoosting,FD001_train_12,102,68,91.620642
+FD001,HistGradientBoosting,FD001_train_12,132,38,27.121215
+FD001,HistGradientBoosting,FD001_train_12,162,8,7.3859574
+FD001,HistGradientBoosting,FD001_train_18,49,125,121.20535
+FD001,HistGradientBoosting,FD001_train_18,83,112,121.12915
+FD001,HistGradientBoosting,FD001_train_18,117,78,81.857967
+FD001,HistGradientBoosting,FD001_train_18,152,43,45.563513
+FD001,HistGradientBoosting,FD001_train_18,186,9,9.8646939
+FD001,HistGradientBoosting,FD001_train_2,72,125,122.82289
+FD001,HistGradientBoosting,FD001_train_2,122,125,125
+FD001,HistGradientBoosting,FD001_train_2,173,114,115.70674
+FD001,HistGradientBoosting,FD001_train_2,223,64,64.947171
+FD001,HistGradientBoosting,FD001_train_2,273,14,11.834827
+FD001,HistGradientBoosting,FD001_train_25,58,125,124.95025
+FD001,HistGradientBoosting,FD001_train_25,98,125,117.83094
+FD001,HistGradientBoosting,FD001_train_25,138,92,97.753506
+FD001,HistGradientBoosting,FD001_train_25,179,51,50.10329
+FD001,HistGradientBoosting,FD001_train_25,219,11,7.6551228
+FD001,HistGradientBoosting,FD001_train_29,41,122,125
+FD001,HistGradientBoosting,FD001_train_29,70,93,95.870046
+FD001,HistGradientBoosting,FD001_train_29,98,65,57.776215
+FD001,HistGradientBoosting,FD001_train_29,127,36,33.798516
+FD001,HistGradientBoosting,FD001_train_29,155,8,4.3198636
+FD001,HistGradientBoosting,FD001_train_36,40,118,120.70998
+FD001,HistGradientBoosting,FD001_train_36,68,90,115.49791
+FD001,HistGradientBoosting,FD001_train_36,95,63,68.206831
+FD001,HistGradientBoosting,FD001_train_36,123,35,34.4713
+FD001,HistGradientBoosting,FD001_train_36,151,7,8.4637352
+FD001,HistGradientBoosting,FD001_train_37,43,125,125
+FD001,HistGradientBoosting,FD001_train_37,73,97,99.593729
+FD001,HistGradientBoosting,FD001_train_37,102,68,55.972747
+FD001,HistGradientBoosting,FD001_train_37,132,38,34.972579
+FD001,HistGradientBoosting,FD001_train_37,162,8,8.725324
+FD001,HistGradientBoosting,FD001_train_39,32,96,122.72768
+FD001,HistGradientBoosting,FD001_train_39,55,73,107.12776
+FD001,HistGradientBoosting,FD001_train_39,77,51,73.824566
+FD001,HistGradientBoosting,FD001_train_39,100,28,47.08706
+FD001,HistGradientBoosting,FD001_train_39,122,6,6.4574567
+FD001,HistGradientBoosting,FD001_train_44,48,125,125
+FD001,HistGradientBoosting,FD001_train_44,82,110,118.93406
+FD001,HistGradientBoosting,FD001_train_44,116,76,88.349073
+FD001,HistGradientBoosting,FD001_train_44,149,43,47.756413
+FD001,HistGradientBoosting,FD001_train_44,183,9,9.6999111
+FD001,HistGradientBoosting,FD001_train_49,54,125,124.50999
+FD001,HistGradientBoosting,FD001_train_49,92,123,115.43775
+FD001,HistGradientBoosting,FD001_train_49,129,86,111.01814
+FD001,HistGradientBoosting,FD001_train_49,167,48,39.181683
+FD001,HistGradientBoosting,FD001_train_49,205,10,9.6657644
+FD001,HistGradientBoosting,FD001_train_5,68,125,125
+FD001,HistGradientBoosting,FD001_train_5,115,125,119.46609
+FD001,HistGradientBoosting,FD001_train_5,162,107,100.65069
+FD001,HistGradientBoosting,FD001_train_5,209,60,64.33809
+FD001,HistGradientBoosting,FD001_train_5,256,13,10.526772
+FD001,HistGradientBoosting,FD001_train_57,35,102,125
+FD001,HistGradientBoosting,FD001_train_57,59,78,124.65164
+FD001,HistGradientBoosting,FD001_train_57,83,54,78.202378
+FD001,HistGradientBoosting,FD001_train_57,107,30,36.854067
+FD001,HistGradientBoosting,FD001_train_57,131,6,7.6045219
+FD001,HistGradientBoosting,FD001_train_72,54,125,120.22134
+FD001,HistGradientBoosting,FD001_train_72,91,122,119.38117
+FD001,HistGradientBoosting,FD001_train_72,128,85,96.73136
+FD001,HistGradientBoosting,FD001_train_72,166,47,37.457414
+FD001,HistGradientBoosting,FD001_train_72,203,10,8.3631909
+FD001,HistGradientBoosting,FD001_train_75,58,125,113.39819
+FD001,HistGradientBoosting,FD001_train_75,98,125,99.084487
+FD001,HistGradientBoosting,FD001_train_75,138,91,68.470188
+FD001,HistGradientBoosting,FD001_train_75,178,51,41.096047
+FD001,HistGradientBoosting,FD001_train_75,218,11,12.488513
+FD001,HistGradientBoosting,FD001_train_78,58,125,125
+FD001,HistGradientBoosting,FD001_train_78,99,125,100.76937
+FD001,HistGradientBoosting,FD001_train_78,139,92,80.415329
+FD001,HistGradientBoosting,FD001_train_78,180,51,51.4775
+FD001,HistGradientBoosting,FD001_train_78,220,11,9.9605575
+FD001,HistGradientBoosting,FD001_train_79,50,125,124.19205
+FD001,HistGradientBoosting,FD001_train_79,85,114,122.71153
+FD001,HistGradientBoosting,FD001_train_79,120,79,87.814322
+FD001,HistGradientBoosting,FD001_train_79,155,44,50.428174
+FD001,HistGradientBoosting,FD001_train_79,190,9,8.8742471
+FD001,HistGradientBoosting,FD001_train_81,60,125,121.96487
+FD001,HistGradientBoosting,FD001_train_81,102,125,111.88652
+FD001,HistGradientBoosting,FD001_train_81,144,96,107.46741
+FD001,HistGradientBoosting,FD001_train_81,186,54,46.374453
+FD001,HistGradientBoosting,FD001_train_81,228,12,15.828097
+FD001,HistGradientBoosting,FD001_train_84,67,125,116.30198
+FD001,HistGradientBoosting,FD001_train_84,114,125,117.88424
+FD001,HistGradientBoosting,FD001_train_84,161,106,105.5841
+FD001,HistGradientBoosting,FD001_train_84,207,60,70.419941
+FD001,HistGradientBoosting,FD001_train_84,254,13,17.974588
+FD001,HistGradientBoosting,FD001_train_90,39,115,124.48877
+FD001,HistGradientBoosting,FD001_train_90,66,88,102.74403
+FD001,HistGradientBoosting,FD001_train_90,93,61,67.813898
+FD001,HistGradientBoosting,FD001_train_90,120,34,38.683128
+FD001,HistGradientBoosting,FD001_train_90,147,7,8.6683056
+FD001,HistGradientBoosting (raw target),FD001_train_1,48,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_1,82,110,125
+FD001,HistGradientBoosting (raw target),FD001_train_1,116,76,99.887226
+FD001,HistGradientBoosting (raw target),FD001_train_1,149,43,60.151906
+FD001,HistGradientBoosting (raw target),FD001_train_1,183,9,14.540569
+FD001,HistGradientBoosting (raw target),FD001_train_12,43,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_12,73,97,110.82024
+FD001,HistGradientBoosting (raw target),FD001_train_12,102,68,89.280938
+FD001,HistGradientBoosting (raw target),FD001_train_12,132,38,28.259893
+FD001,HistGradientBoosting (raw target),FD001_train_12,162,8,7.5536174
+FD001,HistGradientBoosting (raw target),FD001_train_18,49,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_18,83,112,125
+FD001,HistGradientBoosting (raw target),FD001_train_18,117,78,83.854315
+FD001,HistGradientBoosting (raw target),FD001_train_18,152,43,52.035383
+FD001,HistGradientBoosting (raw target),FD001_train_18,186,9,11.235938
+FD001,HistGradientBoosting (raw target),FD001_train_2,72,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_2,122,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_2,173,114,115.22626
+FD001,HistGradientBoosting (raw target),FD001_train_2,223,64,63.189709
+FD001,HistGradientBoosting (raw target),FD001_train_2,273,14,14.078955
+FD001,HistGradientBoosting (raw target),FD001_train_25,58,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_25,98,125,124.91265
+FD001,HistGradientBoosting (raw target),FD001_train_25,138,92,108.26242
+FD001,HistGradientBoosting (raw target),FD001_train_25,179,51,45.777106
+FD001,HistGradientBoosting (raw target),FD001_train_25,219,11,10.280819
+FD001,HistGradientBoosting (raw target),FD001_train_29,41,122,125
+FD001,HistGradientBoosting (raw target),FD001_train_29,70,93,109.61861
+FD001,HistGradientBoosting (raw target),FD001_train_29,98,65,64.455759
+FD001,HistGradientBoosting (raw target),FD001_train_29,127,36,36.216994
+FD001,HistGradientBoosting (raw target),FD001_train_29,155,8,5.0374689
+FD001,HistGradientBoosting (raw target),FD001_train_36,40,118,125
+FD001,HistGradientBoosting (raw target),FD001_train_36,68,90,125
+FD001,HistGradientBoosting (raw target),FD001_train_36,95,63,68.582704
+FD001,HistGradientBoosting (raw target),FD001_train_36,123,35,40.782129
+FD001,HistGradientBoosting (raw target),FD001_train_36,151,7,7.9375133
+FD001,HistGradientBoosting (raw target),FD001_train_37,43,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_37,73,97,94.192719
+FD001,HistGradientBoosting (raw target),FD001_train_37,102,68,67.867073
+FD001,HistGradientBoosting (raw target),FD001_train_37,132,38,41.117467
+FD001,HistGradientBoosting (raw target),FD001_train_37,162,8,12.187101
+FD001,HistGradientBoosting (raw target),FD001_train_39,32,96,125
+FD001,HistGradientBoosting (raw target),FD001_train_39,55,73,125
+FD001,HistGradientBoosting (raw target),FD001_train_39,77,51,80.63701
+FD001,HistGradientBoosting (raw target),FD001_train_39,100,28,43.936372
+FD001,HistGradientBoosting (raw target),FD001_train_39,122,6,2.7874207
+FD001,HistGradientBoosting (raw target),FD001_train_44,48,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_44,82,110,125
+FD001,HistGradientBoosting (raw target),FD001_train_44,116,76,87.822443
+FD001,HistGradientBoosting (raw target),FD001_train_44,149,43,47.506983
+FD001,HistGradientBoosting (raw target),FD001_train_44,183,9,10.328252
+FD001,HistGradientBoosting (raw target),FD001_train_49,54,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_49,92,123,117.07986
+FD001,HistGradientBoosting (raw target),FD001_train_49,129,86,100.64679
+FD001,HistGradientBoosting (raw target),FD001_train_49,167,48,43.292042
+FD001,HistGradientBoosting (raw target),FD001_train_49,205,10,13.849026
+FD001,HistGradientBoosting (raw target),FD001_train_5,68,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_5,115,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_5,162,107,97.452822
+FD001,HistGradientBoosting (raw target),FD001_train_5,209,60,70.95177
+FD001,HistGradientBoosting (raw target),FD001_train_5,256,13,11.326823
+FD001,HistGradientBoosting (raw target),FD001_train_57,35,102,125
+FD001,HistGradientBoosting (raw target),FD001_train_57,59,78,125
+FD001,HistGradientBoosting (raw target),FD001_train_57,83,54,90.795874
+FD001,HistGradientBoosting (raw target),FD001_train_57,107,30,36.329778
+FD001,HistGradientBoosting (raw target),FD001_train_57,131,6,7.306253
+FD001,HistGradientBoosting (raw target),FD001_train_72,54,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_72,91,122,125
+FD001,HistGradientBoosting (raw target),FD001_train_72,128,85,101.76273
+FD001,HistGradientBoosting (raw target),FD001_train_72,166,47,40.87415
+FD001,HistGradientBoosting (raw target),FD001_train_72,203,10,8.4913616
+FD001,HistGradientBoosting (raw target),FD001_train_75,58,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_75,98,125,100.1336
+FD001,HistGradientBoosting (raw target),FD001_train_75,138,91,71.351276
+FD001,HistGradientBoosting (raw target),FD001_train_75,178,51,41.277027
+FD001,HistGradientBoosting (raw target),FD001_train_75,218,11,9.0664215
+FD001,HistGradientBoosting (raw target),FD001_train_78,58,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_78,99,125,83.90427
+FD001,HistGradientBoosting (raw target),FD001_train_78,139,92,78.173081
+FD001,HistGradientBoosting (raw target),FD001_train_78,180,51,51.535634
+FD001,HistGradientBoosting (raw target),FD001_train_78,220,11,12.396484
+FD001,HistGradientBoosting (raw target),FD001_train_79,50,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_79,85,114,125
+FD001,HistGradientBoosting (raw target),FD001_train_79,120,79,76.426727
+FD001,HistGradientBoosting (raw target),FD001_train_79,155,44,54.141095
+FD001,HistGradientBoosting (raw target),FD001_train_79,190,9,8.1006968
+FD001,HistGradientBoosting (raw target),FD001_train_81,60,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_81,102,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_81,144,96,113.48159
+FD001,HistGradientBoosting (raw target),FD001_train_81,186,54,45.37372
+FD001,HistGradientBoosting (raw target),FD001_train_81,228,12,15.606928
+FD001,HistGradientBoosting (raw target),FD001_train_84,67,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_84,114,125,125
+FD001,HistGradientBoosting (raw target),FD001_train_84,161,106,98.334654
+FD001,HistGradientBoosting (raw target),FD001_train_84,207,60,64.375782
+FD001,HistGradientBoosting (raw target),FD001_train_84,254,13,22.251303
+FD001,HistGradientBoosting (raw target),FD001_train_90,39,115,125
+FD001,HistGradientBoosting (raw target),FD001_train_90,66,88,105.24903
+FD001,HistGradientBoosting (raw target),FD001_train_90,93,61,62.539662
+FD001,HistGradientBoosting (raw target),FD001_train_90,120,34,43.354332
+FD001,HistGradientBoosting (raw target),FD001_train_90,147,7,10.766877
+FD003,Ridge,FD003_train_1,65,125,119.79437
+FD003,Ridge,FD003_train_1,111,125,108.33231
+FD003,Ridge,FD003_train_1,156,103,85.657647
+FD003,Ridge,FD003_train_1,201,58,58.933557
+FD003,Ridge,FD003_train_1,247,12,0
+FD003,Ridge,FD003_train_12,43,125,118.18066
+FD003,Ridge,FD003_train_12,73,97,103.609
+FD003,Ridge,FD003_train_12,102,68,95.115959
+FD003,Ridge,FD003_train_12,132,38,65.829305
+FD003,Ridge,FD003_train_12,162,8,4.5835183
+FD003,Ridge,FD003_train_18,112,125,125
+FD003,Ridge,FD003_train_18,190,125,125
+FD003,Ridge,FD003_train_18,269,125,105.65389
+FD003,Ridge,FD003_train_18,347,100,82.880243
+FD003,Ridge,FD003_train_18,425,22,9.6062985
+FD003,Ridge,FD003_train_2,64,125,122.8415
+FD003,Ridge,FD003_train_2,108,125,113.62617
+FD003,Ridge,FD003_train_2,152,101,104.29735
+FD003,Ridge,FD003_train_2,197,56,80.898332
+FD003,Ridge,FD003_train_2,241,12,0
+FD003,Ridge,FD003_train_25,49,125,125
+FD003,Ridge,FD003_train_25,83,110,112.83658
+FD003,Ridge,FD003_train_25,116,77,97.81072
+FD003,Ridge,FD003_train_25,150,43,62.841303
+FD003,Ridge,FD003_train_25,184,9,0
+FD003,Ridge,FD003_train_29,56,125,116.8314
+FD003,Ridge,FD003_train_29,95,125,106.65904
+FD003,Ridge,FD003_train_29,134,89,98.369891
+FD003,Ridge,FD003_train_29,173,50,62.336528
+FD003,Ridge,FD003_train_29,212,11,4.7972896
+FD003,Ridge,FD003_train_36,81,125,122.63218
+FD003,Ridge,FD003_train_36,138,125,110.94593
+FD003,Ridge,FD003_train_36,195,125,92.17081
+FD003,Ridge,FD003_train_36,252,72,64.816496
+FD003,Ridge,FD003_train_36,308,16,0
+FD003,Ridge,FD003_train_37,81,125,125
+FD003,Ridge,FD003_train_37,138,125,124.44835
+FD003,Ridge,FD003_train_37,195,125,111.18872
+FD003,Ridge,FD003_train_37,252,72,88.825397
+FD003,Ridge,FD003_train_37,308,16,7.5968811
+FD003,Ridge,FD003_train_39,72,125,121.27872
+FD003,Ridge,FD003_train_39,123,125,122.41271
+FD003,Ridge,FD003_train_39,173,115,113.77494
+FD003,Ridge,FD003_train_39,224,64,90.944601
+FD003,Ridge,FD003_train_39,274,14,11.612464
+FD003,Ridge,FD003_train_44,45,125,95.415743
+FD003,Ridge,FD003_train_44,77,103,101.29548
+FD003,Ridge,FD003_train_44,108,72,84.505097
+FD003,Ridge,FD003_train_44,140,40,59.023578
+FD003,Ridge,FD003_train_44,171,9,18.616786
+FD003,Ridge,FD003_train_49,64,125,112.59967
+FD003,Ridge,FD003_train_49,109,125,108.86462
+FD003,Ridge,FD003_train_49,154,102,110.10843
+FD003,Ridge,FD003_train_49,199,57,81.744668
+FD003,Ridge,FD003_train_49,244,12,13.750571
+FD003,Ridge,FD003_train_5,54,125,104.7262
+FD003,Ridge,FD003_train_5,91,122,97.346538
+FD003,Ridge,FD003_train_5,128,85,94.339992
+FD003,Ridge,FD003_train_5,166,47,68.391534
+FD003,Ridge,FD003_train_5,203,10,7.1606967
+FD003,Ridge,FD003_train_57,54,125,120.89416
+FD003,Ridge,FD003_train_57,92,123,117.73495
+FD003,Ridge,FD003_train_57,129,86,105.08263
+FD003,Ridge,FD003_train_57,167,48,77.321263
+FD003,Ridge,FD003_train_57,205,10,17.921897
+FD003,Ridge,FD003_train_72,58,125,120.83526
+FD003,Ridge,FD003_train_72,99,125,114.39504
+FD003,Ridge,FD003_train_72,140,92,103.56271
+FD003,Ridge,FD003_train_72,180,52,83.628906
+FD003,Ridge,FD003_train_72,221,11,2.3057334
+FD003,Ridge,FD003_train_75,65,125,123.34751
+FD003,Ridge,FD003_train_75,111,125,111.37898
+FD003,Ridge,FD003_train_75,156,103,100.13206
+FD003,Ridge,FD003_train_75,201,58,74.034755
+FD003,Ridge,FD003_train_75,247,12,0
+FD003,Ridge,FD003_train_78,56,125,114.11629
+FD003,Ridge,FD003_train_78,94,125,104.32716
+FD003,Ridge,FD003_train_78,133,88,83.780121
+FD003,Ridge,FD003_train_78,172,49,55.750199
+FD003,Ridge,FD003_train_78,210,11,0
+FD003,Ridge,FD003_train_79,42,124,105.46431
+FD003,Ridge,FD003_train_79,71,95,106.33801
+FD003,Ridge,FD003_train_79,100,66,89.635418
+FD003,Ridge,FD003_train_79,129,37,59.704536
+FD003,Ridge,FD003_train_79,158,8,0
+FD003,Ridge,FD003_train_81,87,125,125
+FD003,Ridge,FD003_train_81,148,125,120.12081
+FD003,Ridge,FD003_train_81,209,125,109.93938
+FD003,Ridge,FD003_train_81,269,78,83.267376
+FD003,Ridge,FD003_train_81,330,17,14.176243
+FD003,Ridge,FD003_train_84,57,125,114.05299
+FD003,Ridge,FD003_train_84,97,125,118.06397
+FD003,Ridge,FD003_train_84,136,90,108.25739
+FD003,Ridge,FD003_train_84,176,50,73.382205
+FD003,Ridge,FD003_train_84,215,11,0
+FD003,Ridge,FD003_train_90,46,125,106.96215
+FD003,Ridge,FD003_train_90,77,104,101.22827
+FD003,Ridge,FD003_train_90,109,72,96.592664
+FD003,Ridge,FD003_train_90,141,40,68.647853
+FD003,Ridge,FD003_train_90,172,9,0
+FD003,Random Forest,FD003_train_1,65,125,124.91332
+FD003,Random Forest,FD003_train_1,111,125,115.30581
+FD003,Random Forest,FD003_train_1,156,103,91.353308
+FD003,Random Forest,FD003_train_1,201,58,45.339971
+FD003,Random Forest,FD003_train_1,247,12,9.7085305
+FD003,Random Forest,FD003_train_12,43,125,124.7159
+FD003,Random Forest,FD003_train_12,73,97,102.58056
+FD003,Random Forest,FD003_train_12,102,68,86.132221
+FD003,Random Forest,FD003_train_12,132,38,41.290679
+FD003,Random Forest,FD003_train_12,162,8,5.8825127
+FD003,Random Forest,FD003_train_18,112,125,124.82987
+FD003,Random Forest,FD003_train_18,190,125,124.09416
+FD003,Random Forest,FD003_train_18,269,125,116.59086
+FD003,Random Forest,FD003_train_18,347,100,87.63337
+FD003,Random Forest,FD003_train_18,425,22,22.265721
+FD003,Random Forest,FD003_train_2,64,125,124.92124
+FD003,Random Forest,FD003_train_2,108,125,122.54426
+FD003,Random Forest,FD003_train_2,152,101,115.80375
+FD003,Random Forest,FD003_train_2,197,56,70.997447
+FD003,Random Forest,FD003_train_2,241,12,10.326599
+FD003,Random Forest,FD003_train_25,49,125,124.23422
+FD003,Random Forest,FD003_train_25,83,110,123.6935
+FD003,Random Forest,FD003_train_25,116,77,99.496112
+FD003,Random Forest,FD003_train_25,150,43,50.532523
+FD003,Random Forest,FD003_train_25,184,9,11.101116
+FD003,Random Forest,FD003_train_29,56,125,120.69324
+FD003,Random Forest,FD003_train_29,95,125,113.21995
+FD003,Random Forest,FD003_train_29,134,89,88.042737
+FD003,Random Forest,FD003_train_29,173,50,42.597025
+FD003,Random Forest,FD003_train_29,212,11,10.79246
+FD003,Random Forest,FD003_train_36,81,125,124.52416
+FD003,Random Forest,FD003_train_36,138,125,117.09946
+FD003,Random Forest,FD003_train_36,195,125,86.143246
+FD003,Random Forest,FD003_train_36,252,72,46.857345
+FD003,Random Forest,FD003_train_36,308,16,8.5307778
+FD003,Random Forest,FD003_train_37,81,125,124.94441
+FD003,Random Forest,FD003_train_37,138,125,120.25967
+FD003,Random Forest,FD003_train_37,195,125,116.06998
+FD003,Random Forest,FD003_train_37,252,72,76.103717
+FD003,Random Forest,FD003_train_37,308,16,15.751313
+FD003,Random Forest,FD003_train_39,72,125,124.72189
+FD003,Random Forest,FD003_train_39,123,125,117.76827
+FD003,Random Forest,FD003_train_39,173,115,112.03049
+FD003,Random Forest,FD003_train_39,224,64,76.326821
+FD003,Random Forest,FD003_train_39,274,14,16.914111
+FD003,Random Forest,FD003_train_44,45,125,121.04106
+FD003,Random Forest,FD003_train_44,77,103,84.885585
+FD003,Random Forest,FD003_train_44,108,72,69.098392
+FD003,Random Forest,FD003_train_44,140,40,42.092039
+FD003,Random Forest,FD003_train_44,171,9,9.6098803
+FD003,Random Forest,FD003_train_49,64,125,124.94126
+FD003,Random Forest,FD003_train_49,109,125,117.7125
+FD003,Random Forest,FD003_train_49,154,102,115.86597
+FD003,Random Forest,FD003_train_49,199,57,65.901809
+FD003,Random Forest,FD003_train_49,244,12,14.414571
+FD003,Random Forest,FD003_train_5,54,125,116.44277
+FD003,Random Forest,FD003_train_5,91,122,111.37261
+FD003,Random Forest,FD003_train_5,128,85,94.571831
+FD003,Random Forest,FD003_train_5,166,47,46.118563
+FD003,Random Forest,FD003_train_5,203,10,9.0571309
+FD003,Random Forest,FD003_train_57,54,125,124.9484
+FD003,Random Forest,FD003_train_57,92,123,112.84653
+FD003,Random Forest,FD003_train_57,129,86,96.881292
+FD003,Random Forest,FD003_train_57,167,48,53.445513
+FD003,Random Forest,FD003_train_57,205,10,15.45386
+FD003,Random Forest,FD003_train_72,58,125,121.23904
+FD003,Random Forest,FD003_train_72,99,125,123.79777
+FD003,Random Forest,FD003_train_72,140,92,95.738805
+FD003,Random Forest,FD003_train_72,180,52,59.330915
+FD003,Random Forest,FD003_train_72,221,11,12.426142
+FD003,Random Forest,FD003_train_75,65,125,124.46302
+FD003,Random Forest,FD003_train_75,111,125,118.52691
+FD003,Random Forest,FD003_train_75,156,103,109.69712
+FD003,Random Forest,FD003_train_75,201,58,55.787064
+FD003,Random Forest,FD003_train_75,247,12,14.077969
+FD003,Random Forest,FD003_train_78,56,125,118.14395
+FD003,Random Forest,FD003_train_78,94,125,108.08522
+FD003,Random Forest,FD003_train_78,133,88,76.326579
+FD003,Random Forest,FD003_train_78,172,49,50.299995
+FD003,Random Forest,FD003_train_78,210,11,6.599598
+FD003,Random Forest,FD003_train_79,42,124,119.65662
+FD003,Random Forest,FD003_train_79,71,95,102.02448
+FD003,Random Forest,FD003_train_79,100,66,78.572548
+FD003,Random Forest,FD003_train_79,129,37,45.891122
+FD003,Random Forest,FD003_train_79,158,8,11.727083
+FD003,Random Forest,FD003_train_81,87,125,124.9431
+FD003,Random Forest,FD003_train_81,148,125,124.94334
+FD003,Random Forest,FD003_train_81,209,125,109.9751
+FD003,Random Forest,FD003_train_81,269,78,72.595634
+FD003,Random Forest,FD003_train_81,330,17,16.857674
+FD003,Random Forest,FD003_train_84,57,125,124.85174
+FD003,Random Forest,FD003_train_84,97,125,122.84689
+FD003,Random Forest,FD003_train_84,136,90,105.86495
+FD003,Random Forest,FD003_train_84,176,50,52.65192
+FD003,Random Forest,FD003_train_84,215,11,11.408087
+FD003,Random Forest,FD003_train_90,46,125,117.81804
+FD003,Random Forest,FD003_train_90,77,104,111.21216
+FD003,Random Forest,FD003_train_90,109,72,83.663506
+FD003,Random Forest,FD003_train_90,141,40,50.086401
+FD003,Random Forest,FD003_train_90,172,9,11.887333
+FD003,HistGradientBoosting,FD003_train_1,65,125,124.90952
+FD003,HistGradientBoosting,FD003_train_1,111,125,120.07106
+FD003,HistGradientBoosting,FD003_train_1,156,103,103.22226
+FD003,HistGradientBoosting,FD003_train_1,201,58,58.376284
+FD003,HistGradientBoosting,FD003_train_1,247,12,11.052437
+FD003,HistGradientBoosting,FD003_train_12,43,125,124.51108
+FD003,HistGradientBoosting,FD003_train_12,73,97,111.89222
+FD003,HistGradientBoosting,FD003_train_12,102,68,82.405137
+FD003,HistGradientBoosting,FD003_train_12,132,38,37.763708
+FD003,HistGradientBoosting,FD003_train_12,162,8,4.5717368
+FD003,HistGradientBoosting,FD003_train_18,112,125,125
+FD003,HistGradientBoosting,FD003_train_18,190,125,125
+FD003,HistGradientBoosting,FD003_train_18,269,125,113.55293
+FD003,HistGradientBoosting,FD003_train_18,347,100,87.937581
+FD003,HistGradientBoosting,FD003_train_18,425,22,19.457364
+FD003,HistGradientBoosting,FD003_train_2,64,125,124.88012
+FD003,HistGradientBoosting,FD003_train_2,108,125,121.35539
+FD003,HistGradientBoosting,FD003_train_2,152,101,119.67165
+FD003,HistGradientBoosting,FD003_train_2,197,56,64.632489
+FD003,HistGradientBoosting,FD003_train_2,241,12,11.266553
+FD003,HistGradientBoosting,FD003_train_25,49,125,118.1711
+FD003,HistGradientBoosting,FD003_train_25,83,110,123.94575
+FD003,HistGradientBoosting,FD003_train_25,116,77,88.336817
+FD003,HistGradientBoosting,FD003_train_25,150,43,40.738786
+FD003,HistGradientBoosting,FD003_train_25,184,9,11.639337
+FD003,HistGradientBoosting,FD003_train_29,56,125,123.26877
+FD003,HistGradientBoosting,FD003_train_29,95,125,110.5454
+FD003,HistGradientBoosting,FD003_train_29,134,89,91.073848
+FD003,HistGradientBoosting,FD003_train_29,173,50,45.461631
+FD003,HistGradientBoosting,FD003_train_29,212,11,9.1667175
+FD003,HistGradientBoosting,FD003_train_36,81,125,120.39156
+FD003,HistGradientBoosting,FD003_train_36,138,125,113.89169
+FD003,HistGradientBoosting,FD003_train_36,195,125,92.644265
+FD003,HistGradientBoosting,FD003_train_36,252,72,60.884475
+FD003,HistGradientBoosting,FD003_train_36,308,16,10.921455
+FD003,HistGradientBoosting,FD003_train_37,81,125,123.77313
+FD003,HistGradientBoosting,FD003_train_37,138,125,123.95258
+FD003,HistGradientBoosting,FD003_train_37,195,125,117.44039
+FD003,HistGradientBoosting,FD003_train_37,252,72,77.509139
+FD003,HistGradientBoosting,FD003_train_37,308,16,15.376287
+FD003,HistGradientBoosting,FD003_train_39,72,125,124.61817
+FD003,HistGradientBoosting,FD003_train_39,123,125,118.31905
+FD003,HistGradientBoosting,FD003_train_39,173,115,111.11989
+FD003,HistGradientBoosting,FD003_train_39,224,64,72.69694
+FD003,HistGradientBoosting,FD003_train_39,274,14,14.47316
+FD003,HistGradientBoosting,FD003_train_44,45,125,118.07655
+FD003,HistGradientBoosting,FD003_train_44,77,103,81.688877
+FD003,HistGradientBoosting,FD003_train_44,108,72,56.822995
+FD003,HistGradientBoosting,FD003_train_44,140,40,42.391425
+FD003,HistGradientBoosting,FD003_train_44,171,9,8.9589856
+FD003,HistGradientBoosting,FD003_train_49,64,125,124.6062
+FD003,HistGradientBoosting,FD003_train_49,109,125,119.24886
+FD003,HistGradientBoosting,FD003_train_49,154,102,120.37191
+FD003,HistGradientBoosting,FD003_train_49,199,57,72.694204
+FD003,HistGradientBoosting,FD003_train_49,244,12,11.531811
+FD003,HistGradientBoosting,FD003_train_5,54,125,113.85087
+FD003,HistGradientBoosting,FD003_train_5,91,122,110.19843
+FD003,HistGradientBoosting,FD003_train_5,128,85,91.185228
+FD003,HistGradientBoosting,FD003_train_5,166,47,46.166027
+FD003,HistGradientBoosting,FD003_train_5,203,10,7.1680696
+FD003,HistGradientBoosting,FD003_train_57,54,125,125
+FD003,HistGradientBoosting,FD003_train_57,92,123,113.806
+FD003,HistGradientBoosting,FD003_train_57,129,86,94.12516
+FD003,HistGradientBoosting,FD003_train_57,167,48,45.65733
+FD003,HistGradientBoosting,FD003_train_57,205,10,11.13632
+FD003,HistGradientBoosting,FD003_train_72,58,125,118.35842
+FD003,HistGradientBoosting,FD003_train_72,99,125,117.45288
+FD003,HistGradientBoosting,FD003_train_72,140,92,96.260603
+FD003,HistGradientBoosting,FD003_train_72,180,52,58.385391
+FD003,HistGradientBoosting,FD003_train_72,221,11,9.683514
+FD003,HistGradientBoosting,FD003_train_75,65,125,124.70319
+FD003,HistGradientBoosting,FD003_train_75,111,125,109.50164
+FD003,HistGradientBoosting,FD003_train_75,156,103,95.647472
+FD003,HistGradientBoosting,FD003_train_75,201,58,53.38968
+FD003,HistGradientBoosting,FD003_train_75,247,12,13.734201
+FD003,HistGradientBoosting,FD003_train_78,56,125,115.56534
+FD003,HistGradientBoosting,FD003_train_78,94,125,113.15282
+FD003,HistGradientBoosting,FD003_train_78,133,88,76.04186
+FD003,HistGradientBoosting,FD003_train_78,172,49,54.555774
+FD003,HistGradientBoosting,FD003_train_78,210,11,6.4547926
+FD003,HistGradientBoosting,FD003_train_79,42,124,120.48774
+FD003,HistGradientBoosting,FD003_train_79,71,95,93.908198
+FD003,HistGradientBoosting,FD003_train_79,100,66,64.978815
+FD003,HistGradientBoosting,FD003_train_79,129,37,39.555447
+FD003,HistGradientBoosting,FD003_train_79,158,8,12.268199
+FD003,HistGradientBoosting,FD003_train_81,87,125,124.49687
+FD003,HistGradientBoosting,FD003_train_81,148,125,125
+FD003,HistGradientBoosting,FD003_train_81,209,125,114.36252
+FD003,HistGradientBoosting,FD003_train_81,269,78,71.074243
+FD003,HistGradientBoosting,FD003_train_81,330,17,14.406322
+FD003,HistGradientBoosting,FD003_train_84,57,125,123.65321
+FD003,HistGradientBoosting,FD003_train_84,97,125,122.20235
+FD003,HistGradientBoosting,FD003_train_84,136,90,102.12983
+FD003,HistGradientBoosting,FD003_train_84,176,50,52.677088
+FD003,HistGradientBoosting,FD003_train_84,215,11,9.6041724
+FD003,HistGradientBoosting,FD003_train_90,46,125,119.9766
+FD003,HistGradientBoosting,FD003_train_90,77,104,108.63994
+FD003,HistGradientBoosting,FD003_train_90,109,72,87.188079
+FD003,HistGradientBoosting,FD003_train_90,141,40,51.422706
+FD003,HistGradientBoosting,FD003_train_90,172,9,11.34631
+FD003,HistGradientBoosting (raw target),FD003_train_1,65,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_1,111,125,115.07855
+FD003,HistGradientBoosting (raw target),FD003_train_1,156,103,96.354757
+FD003,HistGradientBoosting (raw target),FD003_train_1,201,58,65.835716
+FD003,HistGradientBoosting (raw target),FD003_train_1,247,12,13.485407
+FD003,HistGradientBoosting (raw target),FD003_train_12,43,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_12,73,97,114.16458
+FD003,HistGradientBoosting (raw target),FD003_train_12,102,68,78.948274
+FD003,HistGradientBoosting (raw target),FD003_train_12,132,38,36.333648
+FD003,HistGradientBoosting (raw target),FD003_train_12,162,8,9.737325
+FD003,HistGradientBoosting (raw target),FD003_train_18,112,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_18,190,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_18,269,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_18,347,100,91.722957
+FD003,HistGradientBoosting (raw target),FD003_train_18,425,22,19.373994
+FD003,HistGradientBoosting (raw target),FD003_train_2,64,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_2,108,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_2,152,101,117.62387
+FD003,HistGradientBoosting (raw target),FD003_train_2,197,56,66.481399
+FD003,HistGradientBoosting (raw target),FD003_train_2,241,12,13.43406
+FD003,HistGradientBoosting (raw target),FD003_train_25,49,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_25,83,110,125
+FD003,HistGradientBoosting (raw target),FD003_train_25,116,77,91.207982
+FD003,HistGradientBoosting (raw target),FD003_train_25,150,43,43.836528
+FD003,HistGradientBoosting (raw target),FD003_train_25,184,9,15.293366
+FD003,HistGradientBoosting (raw target),FD003_train_29,56,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_29,95,125,115.05053
+FD003,HistGradientBoosting (raw target),FD003_train_29,134,89,94.745998
+FD003,HistGradientBoosting (raw target),FD003_train_29,173,50,45.410083
+FD003,HistGradientBoosting (raw target),FD003_train_29,212,11,13.562998
+FD003,HistGradientBoosting (raw target),FD003_train_36,81,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_36,138,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_36,195,125,88.089291
+FD003,HistGradientBoosting (raw target),FD003_train_36,252,72,53.057839
+FD003,HistGradientBoosting (raw target),FD003_train_36,308,16,11.841513
+FD003,HistGradientBoosting (raw target),FD003_train_37,81,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_37,138,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_37,195,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_37,252,72,76.431235
+FD003,HistGradientBoosting (raw target),FD003_train_37,308,16,14.319591
+FD003,HistGradientBoosting (raw target),FD003_train_39,72,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_39,123,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_39,173,115,106.72201
+FD003,HistGradientBoosting (raw target),FD003_train_39,224,64,80.011373
+FD003,HistGradientBoosting (raw target),FD003_train_39,274,14,13.276655
+FD003,HistGradientBoosting (raw target),FD003_train_44,45,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_44,77,103,90.201472
+FD003,HistGradientBoosting (raw target),FD003_train_44,108,72,69.688269
+FD003,HistGradientBoosting (raw target),FD003_train_44,140,40,38.311089
+FD003,HistGradientBoosting (raw target),FD003_train_44,171,9,10.51334
+FD003,HistGradientBoosting (raw target),FD003_train_49,64,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_49,109,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_49,154,102,113.93489
+FD003,HistGradientBoosting (raw target),FD003_train_49,199,57,66.823921
+FD003,HistGradientBoosting (raw target),FD003_train_49,244,12,10.488589
+FD003,HistGradientBoosting (raw target),FD003_train_5,54,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_5,91,122,103.52675
+FD003,HistGradientBoosting (raw target),FD003_train_5,128,85,89.267311
+FD003,HistGradientBoosting (raw target),FD003_train_5,166,47,46.138724
+FD003,HistGradientBoosting (raw target),FD003_train_5,203,10,6.0300513
+FD003,HistGradientBoosting (raw target),FD003_train_57,54,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_57,92,123,125
+FD003,HistGradientBoosting (raw target),FD003_train_57,129,86,94.404964
+FD003,HistGradientBoosting (raw target),FD003_train_57,167,48,44.678418
+FD003,HistGradientBoosting (raw target),FD003_train_57,205,10,10.032751
+FD003,HistGradientBoosting (raw target),FD003_train_72,58,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_72,99,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_72,140,92,113.07169
+FD003,HistGradientBoosting (raw target),FD003_train_72,180,52,58.737302
+FD003,HistGradientBoosting (raw target),FD003_train_72,221,11,11.206459
+FD003,HistGradientBoosting (raw target),FD003_train_75,65,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_75,111,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_75,156,103,88.59783
+FD003,HistGradientBoosting (raw target),FD003_train_75,201,58,53.130331
+FD003,HistGradientBoosting (raw target),FD003_train_75,247,12,16.829803
+FD003,HistGradientBoosting (raw target),FD003_train_78,56,125,123.19674
+FD003,HistGradientBoosting (raw target),FD003_train_78,94,125,107.34979
+FD003,HistGradientBoosting (raw target),FD003_train_78,133,88,77.59615
+FD003,HistGradientBoosting (raw target),FD003_train_78,172,49,49.0887
+FD003,HistGradientBoosting (raw target),FD003_train_78,210,11,11.325545
+FD003,HistGradientBoosting (raw target),FD003_train_79,42,124,125
+FD003,HistGradientBoosting (raw target),FD003_train_79,71,95,87.062552
+FD003,HistGradientBoosting (raw target),FD003_train_79,100,66,70.422954
+FD003,HistGradientBoosting (raw target),FD003_train_79,129,37,47.269826
+FD003,HistGradientBoosting (raw target),FD003_train_79,158,8,15.647138
+FD003,HistGradientBoosting (raw target),FD003_train_81,87,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_81,148,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_81,209,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_81,269,78,73.125297
+FD003,HistGradientBoosting (raw target),FD003_train_81,330,17,13.204418
+FD003,HistGradientBoosting (raw target),FD003_train_84,57,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_84,97,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_84,136,90,120.45203
+FD003,HistGradientBoosting (raw target),FD003_train_84,176,50,53.033021
+FD003,HistGradientBoosting (raw target),FD003_train_84,215,11,11.573529
+FD003,HistGradientBoosting (raw target),FD003_train_90,46,125,125
+FD003,HistGradientBoosting (raw target),FD003_train_90,77,104,109.64091
+FD003,HistGradientBoosting (raw target),FD003_train_90,109,72,90.727304
+FD003,HistGradientBoosting (raw target),FD003_train_90,141,40,58.413237
+FD003,HistGradientBoosting (raw target),FD003_train_90,172,9,13.251958
